@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Page</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- PROFILE -->
+        <div class="profile">
+            <img src="html.jpg" alt="My Photo" class="profile-img">
+            <h1>Jeramie Villasan</h1>
+            <p class="about">BSIT Student | Future Developer</p>
+        </div>
+
+        <!-- ABOUT -->
+        <section>
+            <h2>About Me</h2>
+            <p>
+                Hello! I am currently learning web development. I enjoy coding (depends on my mood).
+            </p>
+        </section>
+
+        <!-- CONTACT -->
+        <section>
+            <h2>Contact Me</h2>
+
+            <form id="contactForm">
+                <input type="text" id="name" placeholder="Your Name">
+                <input type="email" id="email" placeholder="Your Email">
+                <textarea id="message" placeholder="Your Message"></textarea>
+                <button type="submit">Send</button>
+            </form>
+
+            <p id="error" class="error"></p>
+            <p id="success" class="success"></p>
+        </section>
+
+    </div>
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
